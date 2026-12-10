@@ -13,8 +13,8 @@ staggered scroll animations.
 * **Scroll Reveal Animations:** Uses ScrollReveal to animate the hero image, headline, copy, search bar, and floating feature cards into view.
 
 ## Limitations 
-* ** Navigation is non-functional. 
-* ** Reason : The project was designed to showcase my HTML, CSS and Javascript skills, with a primary focus on creating a visually appealing and well-structured landing page rather than developing a fully functional website.
+* Navigation is non-functional. 
+* Reason : The project was designed to showcase my HTML, CSS and Javascript skills, with a primary focus on creating a visually appealing and well-structured landing page rather than developing a fully functional website.
 
 ## Tech Stack
 
